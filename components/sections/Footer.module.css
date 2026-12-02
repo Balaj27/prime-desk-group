@@ -33,7 +33,7 @@
 }
 
 .logo img {
-  height: 50px;
+  height: 34px;
   width: auto;
 }
 
@@ -200,10 +200,6 @@
 
   .brand p {
     max-width: none;
-  }
-
-  .logo img {
-    height: 40px;
   }
 
   .columns {

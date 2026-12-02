@@ -24,9 +24,8 @@ export default function Nav({ content: nav, overlay = false }: Props) {
   return (
     <nav className={styles.nav} data-open={menuOpen} data-overlay={overlay} data-scrolled={scrolled} aria-label="Main">
       <div className={styles.container}>
-        <a href="/" className={styles.logo}>
-          <Image src="/images/primedesk-logo.png" alt="" width={46} height={40} unoptimized />
-          <span>{nav.name}</span>
+        <a href="/" className={styles.logo} data-logo-on-dark={overlay || undefined}>
+          <Image src="/images/primedesk-logo.png" alt={nav.name} width={6000} height={1170} unoptimized />
         </a>
 
         <div className={styles.links}>

@@ -83,6 +83,26 @@ img {
   display: block;
 }
 
+@supports (mask-image: url("/images/primedesk-logo.png")) {
+  [data-logo-on-dark] {
+    position: relative;
+  }
+
+  [data-logo-on-dark] > img {
+    opacity: 0;
+  }
+
+  [data-logo-on-dark]::after {
+    position: absolute;
+    inset: 0;
+    content: "";
+    pointer-events: none;
+    /* The color changes in the transparent gap between the symbol and the lettering. */
+    background: linear-gradient(90deg, #0066ff 23%, var(--white) 23%);
+    mask: url("/images/primedesk-logo.png") center / 100% 100% no-repeat;
+  }
+}
+
 .reveal {
   opacity: 0;
   transform: translateY(60px);

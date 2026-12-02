@@ -35,18 +35,11 @@
 }
 
 .logo {
-  display: inline-flex;
   flex: none;
-  align-items: center;
-  gap: 10px;
-  color: var(--ink);
-  font-size: clamp(24px, 2.45vw, 30px);
-  font-weight: 700;
-  line-height: 1;
 }
 
 .logo img {
-  height: 40px;
+  height: 32px;
   width: auto;
 }
 
@@ -71,7 +64,6 @@
   color: var(--accent);
 }
 
-.nav[data-overlay="true"] .logo,
 .nav[data-overlay="true"] .link {
   color: var(--white);
 }

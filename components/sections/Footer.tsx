@@ -12,8 +12,8 @@ export default function Footer({ content: footer }: Props) {
       <div className={styles.container}>
         <Reveal className={styles.top}>
           <div className={styles.brand}>
-            <a href="/" className={styles.logo}>
-              <Image src="/images/primedesk-logo.png" alt={footer.name} width={58} height={50} unoptimized />
+            <a href="/" className={styles.logo} data-logo-on-dark>
+              <Image src="/images/primedesk-logo.png" alt={footer.name} width={6000} height={1170} unoptimized />
             </a>
             <p>{footer.description}</p>
           </div>
