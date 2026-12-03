@@ -114,7 +114,6 @@
   "contact": {
     "hero": {
       "heading": "Let's talk",
-      "lead": "Tell us about your business. We'll tell you where we'd start.",
       "image": {
         "src": "/images/contact-portrait.webp"
       },

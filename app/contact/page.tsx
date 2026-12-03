@@ -10,10 +10,11 @@ import { pageMetadata } from "@/lib/site";
 
 const page = pages.contact;
 const title = "Contact PrimeDesk | Book a Call";
+const description = "Contact PrimeDesk about marketing, web, brand, and events for your business.";
 
 export const metadata = pageMetadata({
   title,
-  description: page.hero.lead,
+  description,
   path: "/contact",
   image: "/og/contact.jpg",
 });
@@ -21,11 +22,11 @@ export const metadata = pageMetadata({
 export default function ContactPage() {
   return (
     <PageShell>
-      <JsonLd data={webPageSchema("ContactPage", title, "/contact", page.hero.lead)} />
+      <JsonLd data={webPageSchema("ContactPage", title, "/contact", description)} />
       <JsonLd data={breadcrumbSchema("Contact", "/contact")} />
       <ContactHero content={page.hero} />
       <ContactChannels content={page.channels} />
-      <Cta content={landing.cta} />
+      <Cta content={{ ...landing.cta, description: "" }} />
     </PageShell>
   );
 }

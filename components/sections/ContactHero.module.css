@@ -48,17 +48,9 @@
 }
 
 .introCopy h1 {
-  margin-bottom: 12px;
   font-size: clamp(48px, 5.2vw, 76px);
   line-height: .96;
   letter-spacing: -.055em;
-}
-
-.introCopy p {
-  max-width: 25ch;
-  color: #eef4ff;
-  font-size: clamp(16px, 1.4vw, 19px);
-  line-height: 1.5;
 }
 
 .form {
@@ -395,10 +387,6 @@
     background: linear-gradient(90deg, #071329ef, #07183366 62%, transparent);
   }
 
-  .introCopy p {
-    max-width: 34ch;
-  }
-
   .stage {
     min-height: 0;
   }
@@ -424,7 +412,6 @@
   }
 
   .introCopy h1 {
-    margin-bottom: 8px;
     font-size: clamp(38px, 8vw, 54px);
   }
 

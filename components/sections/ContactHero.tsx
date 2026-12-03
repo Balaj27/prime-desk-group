@@ -108,7 +108,6 @@ export default function ContactHero({ content: hero }: Props) {
             />
             <div className={styles.introCopy}>
               <h1>{hero.heading}</h1>
-              <p>{hero.lead}</p>
             </div>
           </div>
           <form ref={formRef} className={styles.form} data-direction={direction} onSubmit={handleSubmit}>
