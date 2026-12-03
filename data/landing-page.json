@@ -265,25 +265,25 @@
         "number": "01",
         "title": "Discover",
         "description": "We learn about your business. Your customers, competitors, vendors, workflows, markets, pricing, margins, team, goals, sales process.",
-        "image": "/images/process-discover.webp"
+        "image": "/images/discover.png"
       },
       {
         "number": "02",
         "title": "Strategize",
         "description": "We build a plan for your business. Your positioning, messaging, offers, channels, content, budget, calendar, priorities, targets.",
-        "image": "/images/process-strategize.webp"
+        "image": "/images/strategize.png"
       },
       {
         "number": "03",
         "title": "Execute",
         "description": "We do the work while you run the business. Content, creative, campaigns, emails, pages, posts, videos, graphics.",
-        "image": "/images/process-execute.webp"
+        "image": "/images/execute.png"
       },
       {
         "number": "04",
         "title": "Optimize",
         "description": "We watch what's working and adjust. Your leads, traffic, engagement, opens, clicks, followers, reviews, conversions, spend, results.",
-        "image": "/images/process-optimize.webp"
+        "image": "/images/optimize.png"
       }
     ]
   },
@@ -291,7 +291,7 @@
     "heading": "How we operate",
     "description": "Small teams win on focus. So do we.",
     "image": {
-      "src": "/images/how-we-operate-transparent.webp",
+      "src": "/images/home-page-middle-section.png",
       "alt": "Illustration of four people with speech bubbles and an upward arrow"
     },
     "items": [
@@ -325,7 +325,7 @@
         "number": "01",
         "title": "Digital Marketing",
         "summary": "The engine. We plan it, run it, and report on it every month.",
-        "image": "/images/service-digital-marketing.webp",
+        "image": "/images/service-digital-marketing.png",
         "offerings": [
           "Digital strategy",
           "Social media",
@@ -343,7 +343,7 @@
         "number": "02",
         "title": "Web & Creative",
         "summary": "Your website and everything built around it. We design it, write it, and keep it current.",
-        "image": "/images/service-visual-identity.webp",
+        "image": "/images/service-web-creative.png",
         "offerings": [
           "Website design",
           "Website SEO",
@@ -357,7 +357,7 @@
         "number": "03",
         "title": "Brand & Documentation",
         "summary": "The look behind your business. Everything your customers see stays consistent.",
-        "image": "/images/service-brand-strategy.webp",
+        "image": "/images/service-brand-documentation.png",
         "offerings": [
           "Brand identity",
           "Brand guidelines",
@@ -372,7 +372,7 @@
         "number": "04",
         "title": "Events & PR",
         "summary": "Offered case by case, in person where geography allows.",
-        "image": "/images/service-digital-marketing.webp",
+        "image": "/images/service-events-pr.png",
         "offerings": [
           "Press releases",
           "Event support",
@@ -425,7 +425,7 @@
     "items": [
       {
         "question": "Who is PrimeDesk for?",
-        "answer": "Owner-led businesses that are great at what they do and too busy to market it. You do not have a marketing team in-house, and you want one."
+        "answer": "Small teams and owner-led businesses that are great at what they do and too busy to market it. You do not have a marketing team in-house, and you want one."
       },
       {
         "question": "Where are you based?",
