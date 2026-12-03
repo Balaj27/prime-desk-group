@@ -29,7 +29,7 @@ export default function Home() {
       <About content={content.about} />
       <Clients content={content.clients} />
       <Process content={content.process} />
-      <Values content={content.values} />
+      <Values content={content.values} imageLeftOnDesktop />
       <Services content={content.services} />
       <Faq content={content.faq} />
       <Cta content={content.cta} />

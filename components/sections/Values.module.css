@@ -76,6 +76,37 @@
   color: var(--gray-115);
 }
 
+@media (min-width: 1200px) {
+  [data-image-left-on-desktop="true"] .columns {
+    grid-template-rows: repeat(3, minmax(148px, auto));
+    gap: 28px 48px;
+  }
+
+  [data-image-left-on-desktop="true"] .column {
+    display: contents;
+  }
+
+  [data-image-left-on-desktop="true"] .image {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    aspect-ratio: auto;
+  }
+
+  .section[data-image-left-on-desktop="true"] .column .card {
+    grid-column: 2;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    aspect-ratio: auto;
+    min-height: 0;
+    padding: 16px 0;
+  }
+
+  [data-image-left-on-desktop="true"] .card > img {
+    flex: none;
+  }
+}
+
 @media (min-width: 1200px) and (max-width: 1439.98px) {
   .section[data-tablet-until-1440="true"] {
     padding: 0 30px;

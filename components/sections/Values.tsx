@@ -4,6 +4,7 @@ import styles from "./Values.module.css";
 
 type Props = {
   content: typeof content.values;
+  imageLeftOnDesktop?: boolean;
   /** Keeps the tablet layout up to 1440px instead of 1200px, as inner pages do. */
   tabletUntil1440?: boolean;
 };
@@ -21,14 +22,14 @@ function ValueCard({ value }: { value: Value }) {
   );
 }
 
-export default function Values({ content: values, tabletUntil1440 = false }: Props) {
+export default function Values({ content: values, imageLeftOnDesktop = false, tabletUntil1440 = false }: Props) {
   // With three cards the image column holds one, as in the original layout.
   const [left, right] =
     values.items.length === 3
       ? [values.items.slice(0, 1), values.items.slice(1)]
       : [values.items.filter((_, index) => index % 2 === 0), values.items.filter((_, index) => index % 2 === 1)];
   return (
-    <section className={styles.section} data-tablet-until-1440={tabletUntil1440}>
+    <section className={styles.section} data-image-left-on-desktop={imageLeftOnDesktop} data-tablet-until-1440={tabletUntil1440}>
       <div className={styles.container}>
         <div className={styles.header}>
           <h2 className="h1">{values.heading}</h2>

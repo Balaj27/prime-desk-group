@@ -17,7 +17,7 @@ function ServiceDetails({ item }: { item: Props["content"]["items"][number] }) {
   return (
     <div className={styles.summary}>
       <p className="body18">{item.summary}</p>
-      <ul className={styles.offerings} data-dense={item.offerings.length > 6}>
+      <ul className={styles.offerings}>
         {item.offerings.map((offering) => (
           <li key={offering} className={styles.offering}>{offering}</li>
         ))}
@@ -44,7 +44,12 @@ export default function Services({ content: services, staticUntil1440 = false }:
         {services.items.map((item, index) => (
           <Fragment key={item.title}>
             <span className={styles.line} data-hidden={index > 0 && active === index - 1} />
-            <article id={item.id} className={styles.row} data-active={active === index} onMouseEnter={() => setActive(index)}>
+            <article
+              id={item.id}
+              className={styles.row}
+              data-active={active === index}
+              onMouseEnter={() => setActive(index)}
+            >
               <div className={styles.expanded}>
                 <Image src={services.background} alt="" fill sizes="100vw" quality={85} className={styles.background} />
                 <div className={styles.expandedInner}>
