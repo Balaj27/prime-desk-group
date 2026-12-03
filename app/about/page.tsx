@@ -28,7 +28,7 @@ export default function AboutPage() {
       <JsonLd data={breadcrumbSchema("About", "/about")} />
       <PageIntro content={page.hero} />
       <Impact content={page.impact} />
-      <Clients content={landing.clients} tabletUntil1440 />
+      <Clients content={landing.clients} />
       <Values content={page.different} tabletUntil1440 />
       <Team content={page.team} />
       <Cta content={page.cta} />

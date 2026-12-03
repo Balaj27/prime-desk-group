@@ -27,7 +27,7 @@ export default function Home() {
       <Hero content={content.hero} />
       <BrandTicker items={content.brandTicker} />
       <About content={content.about} />
-      <Clients content={content.clients} layout="inline" />
+      <Clients content={content.clients} />
       <Process content={content.process} />
       <Values content={content.values} />
       <Services content={content.services} />
