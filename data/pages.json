@@ -188,6 +188,7 @@
         "alt": "The PrimeDesk office"
       },
       "form": {
+        "contactHeading": "Where can we contact you?",
         "name": {
           "label": "Name",
           "placeholder": "Your name"
@@ -205,7 +206,7 @@
           "placeholder": "Your company"
         },
         "needs": {
-          "label": "What do you need help with?",
+          "label": "What do you want help with?",
           "options": [
             "Digital marketing",
             "Web and creative",
@@ -214,8 +215,8 @@
           ]
         },
         "message": {
-          "label": "Anything else we should know?",
-          "placeholder": "Type here..."
+          "label": "Tell us about your goals",
+          "placeholder": "What are you hoping to achieve?"
         },
         "submitLabel": "Send message",
         "sendingLabel": "Sending...",
