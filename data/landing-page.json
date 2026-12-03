@@ -20,7 +20,7 @@
       }
     ],
     "cta": {
-      "label": "Book a call",
+      "label": "Get in Touch",
       "href": "/contact"
     },
     "menuGroups": [
@@ -197,7 +197,7 @@
       "alt": "Portrait lit in blue"
     },
     "primaryCta": {
-      "label": "Book a call",
+      "label": "Get in Touch",
       "href": "/contact"
     },
     "secondaryCta": {
@@ -317,7 +317,7 @@
     "description": "One team for marketing, web, brand, and events.",
     "background": "/images/service-background.webp",
     "cta": {
-      "label": "Book a call",
+      "label": "Get in Touch",
       "href": "/contact"
     },
     "items": [
@@ -470,11 +470,9 @@
     ]
   },
   "cta": {
-    "image": "/images/cta-shape.webp",
-    "heading": "Ready for a marketing team that works inside yours?",
     "description": "Tell us about your business. We'll tell you where we'd start.",
     "button": {
-      "label": "Book a call",
+      "label": "Get in Touch",
       "href": "/contact"
     }
   },

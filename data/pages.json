@@ -31,11 +31,9 @@
       }
     },
     "closing": {
-      "image": "/images/cta-shape.webp",
-      "heading": "Not sure what you need?",
       "description": "Book a call. We'll look at where you are and tell you where to start.",
       "button": {
-        "label": "Book a call",
+        "label": "Get in Touch",
         "href": "/contact"
       }
     }
@@ -125,7 +123,7 @@
         "title": "One project manager",
         "description": "Specialists in social, ads, SEO, design, and web behind them.",
         "cta": {
-          "label": "Book a call",
+          "label": "Get in Touch",
           "href": "/contact"
         }
       },
@@ -170,11 +168,9 @@
       ]
     },
     "cta": {
-      "image": "/images/cta-shape.webp",
-      "heading": "Let's talk about your business",
       "description": "",
       "button": {
-        "label": "Book a call",
+        "label": "Get in Touch",
         "href": "/contact"
       }
     }
