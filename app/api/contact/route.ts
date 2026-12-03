@@ -2,8 +2,7 @@ import { NextResponse } from "next/server";
 
 const MAX_LENGTHS = { name: 120, email: 200, phone: 40, company: 160, message: 4000 };
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-// Resend's shared sender. Replace it with an address on the verified domain once the domain is live.
-const SENDER = "PrimeDesk Website <onboarding@resend.dev>";
+const TEST_SENDER = "PrimeDesk Website <onboarding@resend.dev>";
 
 const text = (value: unknown, max: number) => (typeof value === "string" ? value.trim().slice(0, max) : "");
 const escapeHtml = (value: string) =>
@@ -33,6 +32,7 @@ export async function POST(request: Request) {
 
   const apiKey = process.env.RESEND_API_KEY;
   const recipient = process.env.CONTACT_NOTIFICATION_EMAIL;
+  const sender = process.env.CONTACT_FROM_EMAIL?.trim() || TEST_SENDER;
   if (!apiKey || !recipient) {
     console.error("Contact form is missing RESEND_API_KEY or CONTACT_NOTIFICATION_EMAIL.");
     return NextResponse.json({ error: "The contact form is not configured." }, { status: 500 });
@@ -51,7 +51,7 @@ export async function POST(request: Request) {
     method: "POST",
     headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
     body: JSON.stringify({
-      from: SENDER,
+      from: sender,
       to: [recipient],
       reply_to: email,
       subject: `New website enquiry from ${name.replace(/[\r\n]+/g, " ")}`,
