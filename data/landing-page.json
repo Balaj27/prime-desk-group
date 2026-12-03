@@ -44,19 +44,6 @@
             "href": "/contact"
           }
         ]
-      },
-      {
-        "title": "Legal",
-        "links": [
-          {
-            "label": "Privacy Policy",
-            "href": "/privacy-policy"
-          },
-          {
-            "label": "Terms & Conditions",
-            "href": "/terms-condition"
-          }
-        ]
       }
     ]
   },
