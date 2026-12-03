@@ -4,23 +4,22 @@
       "heading": "One team for marketing, web, brand, and events",
       "description": "Work with us to define the services your business needs.",
       "eyebrow": "Our services",
-      "statement": "You run the business. We run the marketing.",
       "statCard": {
         "title": "One team",
         "image": "/images/You-run-the-business.-We-run-the-marketing.-1.png",
         "icon": "/images/icon-growth-insight.svg",
         "counterEnd": 4,
         "counterSuffix": "",
-        "description": "Service lines under one roof"
+        "description": "Service lines"
       },
       "imageCard": {
         "title": "One partner",
         "image": "/images/You-run-the-business.-We-run-the-marketing.2.png",
         "icon": "/images/icon-brand-growth.svg",
-        "description": "Take the full program or just one service."
+        "description": "Many different marketing solutions."
       },
       "tagCard": {
-        "title": "Use this instead: Small teams and owner-led businesses that are great at what they do and too busy to market it. ",
+        "title": "Small teams and owner-led businesses that are great at what they do and too busy to market it. ",
         "tags": [
           "Real estate",
           "Construction",
@@ -40,40 +39,21 @@
   },
   "about": {
     "hero": {
-      "eyebrow": "About",
-      "statement": "PrimeDesk started in Houston in 2025. We saw the same gap again and again. Small businesses need a full marketing team. Most can't afford to hire one."
+      "heading": "About",
+      "lead": "PrimeDesk started in Houston.",
+      "overview": "We are a team of marketers, designers and developers. Our services fit best for owner-led businesses and small teams that are busy serving their clients.",
+      "paragraphs": [
+        "Marketing is usually an afterthought for these teams, and it is hard to find the time for it. We fill that gap. We join your team and act as your marketing department.",
+        "We come to you with ideas and ask for your input on strategy and execution, so you never have to set the direction yourself. Over time, we learn your business well enough to act as an extension of your team and handle your marketing needs."
+      ]
     },
     "impact": {
-      "heading": "Small businesses deserve a real marketing team",
-      "description": "So we built one you can share. PrimeDesk gives you strategy, content, ads, SEO, web, and brand work from a single team. We join your business and run the work day to day. We are registered in Texas and based in Houston. Our team spans four countries, which keeps work moving across time zones.",
       "review": {
         "quote": "Fareed led large client accounts at a digital agency before starting PrimeDesk. Today he works with small businesses to build marketing that runs every day.",
         "name": "Fareed Huda",
         "role": "Partner",
         "initials": "FH"
-      },
-      "stats": [
-        {
-          "end": 2025,
-          "suffix": "",
-          "label": "Started in Houston"
-        },
-        {
-          "end": 4,
-          "suffix": "",
-          "label": "Countries our team is based in"
-        },
-        {
-          "end": 12,
-          "suffix": " mo",
-          "label": "Partnership term built for results"
-        },
-        {
-          "end": 4,
-          "suffix": "",
-          "label": "Service lines under one roof"
-        }
-      ]
+      }
     },
     "different": {
       "heading": "What makes us different",
@@ -91,23 +71,13 @@
         },
         {
           "icon": "/images/icon-integrity.svg",
-          "title": "Built for small business.",
+          "title": "Built for small teams",
           "description": "Our process and pricing fit small teams."
         },
         {
           "icon": "/images/icon-collaboration.svg",
           "title": "Nimble.",
           "description": "When your priorities change, we adjust without rebuilding the scope."
-        },
-        {
-          "icon": "/images/icon-innovation.svg",
-          "title": "Global coverage.",
-          "description": "A distributed team across time zones."
-        },
-        {
-          "icon": "/images/icon-integrity.svg",
-          "title": "Committed to results.",
-          "description": "Our 12-month term means we are in it with you."
         },
         {
           "icon": "/images/icon-collaboration.svg",
@@ -117,54 +87,27 @@
       ]
     },
     "team": {
-      "heading": "A team across four countries",
-      "description": "One project manager as your point of contact. Specialists in social, ads, SEO, design, and web behind them.",
-      "join": {
-        "eyebrow": "YOUR POINT OF CONTACT",
-        "title": "One project manager",
-        "description": "Specialists in social, ads, SEO, design, and web behind them.",
-        "cta": {
-          "label": "Get in Touch",
-          "href": "/contact"
-        }
-      },
-      "socials": [
-        {
-          "icon": "/images/icon-facebook.svg",
-          "label": "Facebook",
-          "href": "#"
-        },
-        {
-          "icon": "/images/icon-instagram.svg",
-          "label": "Instagram",
-          "href": "#"
-        },
-        {
-          "icon": "/images/icon-linkedin.svg",
-          "label": "LinkedIn",
-          "href": "#"
-        }
-      ],
+      "heading": "Our Team",
       "members": [
         {
           "name": "Fareed",
           "role": "CEO",
-          "image": "/images/team-fareed-studio.webp"
+          "image": "/images/team-fareed-profile.webp"
         },
         {
           "name": "Amit",
-          "role": "Project Manager",
-          "image": "/images/team-amit-studio.webp"
+          "role": "Strategy Lead",
+          "image": "/images/team-amit-profile.webp"
         },
         {
           "name": "Faizan",
           "role": "Designer",
-          "image": "/images/team-faizan-studio.webp"
+          "image": "/images/team-faizan-profile.webp"
         },
         {
           "name": "Balaj",
           "role": "Developer",
-          "image": "/images/team-balaj-studio.webp"
+          "image": "/images/team-balaj-profile.webp"
         }
       ]
     },
@@ -202,7 +145,7 @@
           "placeholder": "Your company"
         },
         "needs": {
-          "label": "What do you want help with?",
+          "label": "Get in touch",
           "options": [
             "Digital marketing",
             "Web and creative",

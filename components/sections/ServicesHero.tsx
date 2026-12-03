@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Appear from "@/components/ui/Appear";
 import Counter from "@/components/ui/Counter";
-import StatementRow from "@/components/ui/StatementRow";
 import type page from "@/data/pages.json";
 import styles from "./ServicesHero.module.css";
 
@@ -30,7 +29,7 @@ export default function ServicesHero({ content: hero }: Props) {
         </div>
 
         <Appear delay={0.2} className={styles.summary}>
-          <StatementRow eyebrow={hero.eyebrow} statement={hero.statement} />
+          <p className="body18">{hero.eyebrow}</p>
         </Appear>
 
         <div className={styles.cards}>

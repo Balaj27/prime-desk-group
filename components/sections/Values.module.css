@@ -78,8 +78,9 @@
 
 @media (min-width: 1200px) {
   [data-image-left-on-desktop="true"] .columns {
-    grid-template-rows: repeat(3, minmax(148px, auto));
+    grid-template-rows: repeat(var(--value-count), auto);
     gap: 28px 48px;
+    min-height: 500px;
   }
 
   [data-image-left-on-desktop="true"] .column {
@@ -88,12 +89,13 @@
 
   [data-image-left-on-desktop="true"] .image {
     grid-column: 1;
-    grid-row: 1 / span 3;
+    grid-row: 1 / -1;
     aspect-ratio: auto;
   }
 
   .section[data-image-left-on-desktop="true"] .column .card {
     grid-column: 2;
+    grid-row: var(--value-row);
     flex-direction: row;
     align-items: center;
     justify-content: flex-start;

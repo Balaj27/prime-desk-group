@@ -1,4 +1,5 @@
 import Image from "next/image";
+import type { CSSProperties } from "react";
 import type content from "@/data/landing-page.json";
 import styles from "./Values.module.css";
 
@@ -10,9 +11,9 @@ type Props = {
 };
 type Value = Props["content"]["items"][number];
 
-function ValueCard({ value }: { value: Value }) {
+function ValueCard({ value, row }: { value: Value; row: number }) {
   return (
-    <article className={styles.card}>
+    <article className={styles.card} style={{ "--value-row": row } as CSSProperties}>
       <Image src={value.icon} alt="" width={44} height={44} unoptimized />
       <div className={styles.text}>
         <h3>{value.title}</h3>
@@ -23,11 +24,12 @@ function ValueCard({ value }: { value: Value }) {
 }
 
 export default function Values({ content: values, imageLeftOnDesktop = false, tabletUntil1440 = false }: Props) {
-  // With three cards the image column holds one, as in the original layout.
+  const cards = values.items.map((value, index) => ({ value, row: index + 1 }));
+  // The smaller layout splits the cards between both columns.
   const [left, right] =
-    values.items.length === 3
-      ? [values.items.slice(0, 1), values.items.slice(1)]
-      : [values.items.filter((_, index) => index % 2 === 0), values.items.filter((_, index) => index % 2 === 1)];
+    cards.length === 3
+      ? [cards.slice(0, 1), cards.slice(1)]
+      : [cards.filter((_, index) => index % 2 === 0), cards.filter((_, index) => index % 2 === 1)];
   return (
     <section className={styles.section} data-image-left-on-desktop={imageLeftOnDesktop} data-tablet-until-1440={tabletUntil1440}>
       <div className={styles.container}>
@@ -35,7 +37,7 @@ export default function Values({ content: values, imageLeftOnDesktop = false, ta
           <h2 className="h1">{values.heading}</h2>
           <p className={`body18 ${styles.description}`}>{values.description}</p>
         </div>
-        <div className={styles.columns}>
+        <div className={styles.columns} style={{ "--value-count": cards.length } as CSSProperties}>
           <div className={styles.column}>
             <div className={styles.image}>
               <Image
@@ -47,13 +49,13 @@ export default function Values({ content: values, imageLeftOnDesktop = false, ta
                 style={{ objectPosition: values.image.position }}
               />
             </div>
-            {left.map((value) => (
-              <ValueCard key={value.title} value={value} />
+            {left.map(({ value, row }) => (
+              <ValueCard key={value.title} value={value} row={row} />
             ))}
           </div>
           <div className={styles.column}>
-            {right.map((value) => (
-              <ValueCard key={value.title} value={value} />
+            {right.map(({ value, row }) => (
+              <ValueCard key={value.title} value={value} row={row} />
             ))}
           </div>
         </div>

@@ -1,12 +1,16 @@
 import Appear from "@/components/ui/Appear";
-import StatementRow from "@/components/ui/StatementRow";
+import type pages from "@/data/pages.json";
 import styles from "./PageIntro.module.css";
 
-export default function PageIntro({ content }: { content: { eyebrow: string; statement: string } }) {
+export default function PageIntro({ content }: { content: typeof pages.about.hero }) {
   return (
     <section className={styles.section}>
       <Appear className={styles.container}>
-        <StatementRow eyebrow={content.eyebrow} statement={content.statement} />
+        <h1 className="h1">{content.heading}</h1>
+        <div className={styles.copy}>
+          <p><strong>{content.lead}</strong> {content.overview}</p>
+          {content.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+        </div>
       </Appear>
     </section>
   );

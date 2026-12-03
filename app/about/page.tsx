@@ -13,10 +13,11 @@ import { pageMetadata } from "@/lib/site";
 
 const page = pages.about;
 const title = "About PrimeDesk | Houston Marketing Team for Small Businesses";
+const description = `${page.hero.lead} ${page.hero.overview}`;
 
 export const metadata = pageMetadata({
   title,
-  description: page.hero.statement,
+  description,
   path: "/about",
   image: "/og/about.jpg",
 });
@@ -24,12 +25,12 @@ export const metadata = pageMetadata({
 export default function AboutPage() {
   return (
     <PageShell>
-      <JsonLd data={webPageSchema("AboutPage", title, "/about", page.hero.statement)} />
+      <JsonLd data={webPageSchema("AboutPage", title, "/about", description)} />
       <JsonLd data={breadcrumbSchema("About", "/about")} />
       <PageIntro content={page.hero} />
       <Impact content={page.impact} />
       <Clients content={landing.clients} />
-      <Values content={page.different} tabletUntil1440 />
+      <Values content={page.different} imageLeftOnDesktop tabletUntil1440 />
       <Team content={page.team} />
       <Cta content={page.cta} />
     </PageShell>

@@ -248,7 +248,7 @@
         "number": "01",
         "title": "Digital Marketing",
         "summary": "The engine. We plan it, run it, and report on it every month.",
-        "image": "/images/service-digital-marketing.png",
+        "image": "/images/service-digital-marketing-photo.webp",
         "offerings": [
           "Digital strategy",
           "Social media",
@@ -266,7 +266,7 @@
         "number": "02",
         "title": "Web & Creative",
         "summary": "Your website and everything built around it. We design it, write it, and keep it current.",
-        "image": "/images/service-web-creative.png",
+        "image": "/images/service-web-creative-photo.webp",
         "offerings": [
           "Website design",
           "Website SEO",
@@ -280,7 +280,7 @@
         "number": "03",
         "title": "Brand & Documentation",
         "summary": "The look behind your business. Everything your customers see stays consistent.",
-        "image": "/images/service-brand-documentation.png",
+        "image": "/images/service-brand-documentation-photo.webp",
         "offerings": [
           "Brand identity",
           "Brand guidelines",
@@ -295,7 +295,7 @@
         "number": "04",
         "title": "Events & PR",
         "summary": "Offered case by case, in person where geography allows.",
-        "image": "/images/service-events-pr.png",
+        "image": "/images/service-events-pr-photo.webp",
         "offerings": [
           "Press releases",
           "Event support",
