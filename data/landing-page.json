@@ -212,7 +212,6 @@
   },
   "values": {
     "heading": "How we operate",
-    "description": "Small teams win on focus. So do we.",
     "image": {
       "src": "/images/home-page-middle-section.png",
       "alt": "Illustration of four people with speech bubbles and an upward arrow"
@@ -447,7 +446,7 @@
           "icon": "/images/icon-email.svg",
           "label": "fareed.huda@primedeskgroup.com",
           "href": "mailto:fareed.huda@primedeskgroup.com",
-          "note": "We aim to reply in 24 hours"
+          "note": ""
         }
       ]
     },
