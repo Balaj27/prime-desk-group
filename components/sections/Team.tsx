@@ -36,7 +36,13 @@ export default function Team({ content: team }: Props) {
             <Reveal key={member.name} soft delay={0.3 + index * 0.1} className={styles.memberSlot}>
               <article className={styles.member}>
                 <div className={styles.photo}>
-                  <Image src={member.image} alt={`${member.name} at PrimeDesk`} fill sizes="(max-width: 809px) 100vw, (max-width: 1199px) 50vw, 285px" quality={85} />
+                  <Image
+                    src={member.image}
+                    alt={`${member.name} at PrimeDesk`}
+                    fill
+                    sizes="(width < 810px) calc(100vw - 40px), (width < 1260px) calc(50vw - 40px), (width < 1440px) 590px, 285px"
+                    quality={85}
+                  />
                   <span className={styles.blur} />
                   <div className={styles.socials}>
                     {team.socials.map((social) => (

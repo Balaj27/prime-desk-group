@@ -146,24 +146,24 @@
       ],
       "members": [
         {
-          "name": "Project manager",
-          "role": "Team member",
-          "image": "/images/team-ethan-carter.webp"
+          "name": "Fareed",
+          "role": "CEO",
+          "image": "/images/team-fareed.webp"
         },
         {
-          "name": "Social and ads",
-          "role": "Team member",
-          "image": "/images/team-olivia-bennett.webp"
+          "name": "Amit",
+          "role": "Project Manager",
+          "image": "/images/team-amit-portrait.webp"
         },
         {
-          "name": "SEO",
-          "role": "Team member",
-          "image": "/images/team-sophia-reynolds.webp"
+          "name": "Faizan",
+          "role": "Designer",
+          "image": "/images/team-faizan-portrait.webp"
         },
         {
-          "name": "Design and web",
-          "role": "Team member",
-          "image": "/images/team-sarah-reynolds.webp"
+          "name": "Balaj",
+          "role": "Developer",
+          "image": "/images/team-balaj.webp"
         }
       ]
     },
