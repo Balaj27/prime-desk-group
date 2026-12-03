@@ -5,9 +5,21 @@ import type pages from "@/data/pages.json";
 import styles from "./LegalContent.module.css";
 
 type Props = {
-  content: typeof pages.legal.privacy;
+  content: {
+    heading: string;
+    description: string;
+    updatedAt: string;
+    rows: {
+      heading: string;
+      blocks: { text: string }[];
+      links?: { href: string; label: string }[];
+      cta?: boolean;
+    }[];
+  };
   cta: typeof pages.legal.shared.cta;
 };
+
+const updatedDate = new Intl.DateTimeFormat("en-US", { dateStyle: "long", timeZone: "UTC" });
 
 export default function LegalContent({ content, cta }: Props) {
   return (
@@ -21,27 +33,30 @@ export default function LegalContent({ content, cta }: Props) {
             <p className={`body18 ${styles.description}`}>{content.description}</p>
           </Appear>
           <Appear delay={0.2} className={styles.updated}>
-            <span className={styles.updatedLabel}>
-              <Image src="/images/icon-updated.svg" alt="" width={22} height={22} unoptimized />
-              {content.updatedLabel}
+            <Image src="/images/icon-updated.svg" alt="" width={22} height={22} unoptimized />
+            <span>
+              Last updated <time dateTime={content.updatedAt}>{updatedDate.format(new Date(content.updatedAt))}</time>
             </span>
-            <span className={styles.separator}>{content.separator}</span>
-            <span className={styles.note}>{content.note}</span>
           </Appear>
         </div>
 
         {content.rows.map((row) => (
-          <div key={row.heading} className={styles.row}>
-            <h3>{row.heading}</h3>
+          <section key={row.heading} className={styles.row}>
+            <h2>{row.heading}</h2>
             <div className={styles.body}>
               {row.blocks.map((block, index) => (
-                <p key={index} className={styles.text}>
-                  {block.text}
-                </p>
+                <p key={index}>{block.text}</p>
               ))}
-              {"cta" in row && <Button href={cta.href} label={cta.label} variant="dark" arrow={false} className={styles.cta} />}
+              {row.links && (
+                <ul className={styles.links}>
+                  {row.links.map((link) => (
+                    <li key={link.href}><a href={link.href}>{link.label}</a></li>
+                  ))}
+                </ul>
+              )}
+              {row.cta && <Button href={cta.href} label={cta.label} variant="dark" arrow={false} className={styles.cta} />}
             </div>
-          </div>
+          </section>
         ))}
       </div>
     </section>

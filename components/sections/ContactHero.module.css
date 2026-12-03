@@ -32,7 +32,7 @@
 .intro img {
   z-index: -2;
   object-fit: cover;
-  object-position: 50% 46%;
+  object-position: 50% 18%;
 }
 
 .intro::after {
@@ -389,10 +389,6 @@
 
   .intro {
     min-height: 200px;
-  }
-
-  .intro img {
-    object-position: 50% 34%;
   }
 
   .intro::after {

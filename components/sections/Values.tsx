@@ -3,7 +3,7 @@ import type content from "@/data/landing-page.json";
 import styles from "./Values.module.css";
 
 type Props = {
-  content: typeof content.values;
+  content: typeof content.values & { image: { position?: string } };
   imageLeftOnDesktop?: boolean;
   /** Keeps the tablet layout up to 1440px instead of 1200px, as inner pages do. */
   tabletUntil1440?: boolean;
@@ -38,7 +38,14 @@ export default function Values({ content: values, imageLeftOnDesktop = false, ta
         <div className={styles.columns}>
           <div className={styles.column}>
             <div className={styles.image}>
-              <Image src={values.image.src} alt={values.image.alt} fill sizes="(max-width: 809px) 100vw, 590px" quality={85} />
+              <Image
+                src={values.image.src}
+                alt={values.image.alt}
+                fill
+                sizes="(max-width: 809px) 100vw, 590px"
+                quality={85}
+                style={{ objectPosition: values.image.position }}
+              />
             </div>
             {left.map((value) => (
               <ValueCard key={value.title} value={value} />

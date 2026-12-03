@@ -2,7 +2,7 @@
   "services": {
     "hero": {
       "heading": "One team for marketing, web, brand, and events",
-      "description": "Hire us for the full job or for a single piece. Either way, you get a team that learns your business and does the work.",
+      "description": "Work with us to define the services your business needs.",
       "eyebrow": "Our services",
       "statement": "You run the business. We run the marketing.",
       "statCard": {
@@ -20,7 +20,7 @@
         "description": "Take the full program or just one service."
       },
       "tagCard": {
-        "title": "Small businesses in real estate, construction, legal, healthcare, and financial services.",
+        "title": "Use this instead: Small teams and owner-led businesses that are great at what they do and too busy to market it. ",
         "tags": [
           "Real estate",
           "Construction",
@@ -148,22 +148,22 @@
         {
           "name": "Fareed",
           "role": "CEO",
-          "image": "/images/team-fareed.webp"
+          "image": "/images/team-fareed-studio.webp"
         },
         {
           "name": "Amit",
           "role": "Project Manager",
-          "image": "/images/team-amit-portrait.webp"
+          "image": "/images/team-amit-studio.webp"
         },
         {
           "name": "Faizan",
           "role": "Designer",
-          "image": "/images/team-faizan-portrait.webp"
+          "image": "/images/team-faizan-studio.webp"
         },
         {
           "name": "Balaj",
           "role": "Developer",
-          "image": "/images/team-balaj.webp"
+          "image": "/images/team-balaj-studio.webp"
         }
       ]
     },
@@ -180,8 +180,7 @@
       "heading": "Let's talk",
       "lead": "Tell us about your business. We'll tell you where we'd start.",
       "image": {
-        "src": "/images/contact-office.webp",
-        "alt": "The PrimeDesk office"
+        "src": "/images/contact-portrait.webp"
       },
       "form": {
         "contactHeading": "Where can we contact you?",
@@ -246,16 +245,95 @@
   "legal": {
     "privacy": {
       "heading": "Privacy Policy",
-      "description": "How PrimeDesk collects, uses, and protects your information.",
-      "updatedLabel": "Last Updated:",
-      "separator": "|",
-      "note": "Please read carefully before using our services",
+      "description": "How PrimeDesk handles information from website visits and enquiries.",
+      "updatedAt": "2026-12-04",
       "rows": [
         {
-          "heading": "Privacy Policy",
+          "heading": "What this policy covers",
           "blocks": [
             {
-              "text": "Our privacy policy is being finalized and will be published here. For questions in the meantime, please contact us."
+              "text": "This policy explains how PrimeDesk Business Solutions handles personal information when you visit our public website, submit the contact form, or contact us about our services. If we handle personal information for a client project, the applicable client agreement and the client’s instructions govern that work."
+            }
+          ]
+        },
+        {
+          "heading": "Information you provide",
+          "blocks": [
+            {
+              "text": "The contact form asks for your name, email address, and the services you’re interested in. You can also provide your phone number, company name, and project goals. If you contact us directly by email or phone, we receive the information you choose to share."
+            },
+            {
+              "text": "Please keep enquiries focused on your business needs and avoid submitting passwords, payment card details, medical records, or other sensitive information."
+            }
+          ]
+        },
+        {
+          "heading": "Website visits and technical data",
+          "blocks": [
+            {
+              "text": "Our website runs on Vercel. When you visit, hosting and security services may process technical data such as your IP address, browser information, requested pages, and request timestamps. This helps serve the website, diagnose errors, and protect it from abuse."
+            }
+          ]
+        },
+        {
+          "heading": "How we use information",
+          "blocks": [
+            {
+              "text": "We use enquiry information to reply, understand the services you need, discuss a possible project, and follow up on your enquiry. We may also use information to maintain records, operate and protect the website, and meet legal obligations."
+            }
+          ]
+        },
+        {
+          "heading": "Service providers and disclosures",
+          "blocks": [
+            {
+              "text": "Vercel hosts the website and runs the contact form endpoint. Resend delivers form submissions by email to the inbox that handles PrimeDesk enquiries. These services process information as part of providing hosting or email delivery."
+            },
+            {
+              "text": "We may also disclose information where required by law or where necessary to protect the site, our business, or others."
+            }
+          ],
+          "links": [
+            {
+              "label": "Vercel Privacy Notice",
+              "href": "https://vercel.com/legal/privacy-notice"
+            },
+            {
+              "label": "Resend Privacy Policy",
+              "href": "https://resend.com/legal/privacy-policy"
+            }
+          ]
+        },
+        {
+          "heading": "How long information is kept",
+          "blocks": [
+            {
+              "text": "How long we keep enquiry information depends on the status of the enquiry, whether it leads to a business relationship, and any applicable legal or recordkeeping requirements."
+            }
+          ]
+        },
+        {
+          "heading": "Your privacy choices",
+          "blocks": [
+            {
+              "text": "Contact us to ask about the information we hold about you or to request access, correction, or deletion. Depending on applicable law, you may also be able to request a copy of your information, opt out of certain uses, or appeal a decision about your request. We may ask for enough information to verify your identity before responding."
+            },
+            {
+              "text": "If you want us to stop following up on an enquiry, you can tell us by replying to our email."
+            }
+          ]
+        },
+        {
+          "heading": "Changes and contact",
+          "blocks": [
+            {
+              "text": "If this policy changes, we’ll post the revised version here and update the date at the top. Direct privacy questions or requests to PrimeDesk Business Solutions in Houston, Texas."
+            }
+          ],
+          "links": [
+            {
+              "label": "Email PrimeDesk about privacy",
+              "href": "mailto:fareed.huda@primedeskgroup.com"
             }
           ],
           "cta": true
@@ -264,16 +342,88 @@
     },
     "terms": {
       "heading": "Terms & Conditions",
-      "description": "The terms that apply when you use the PrimeDesk website and services.",
-      "updatedLabel": "Last Updated:",
-      "separator": "|",
-      "note": "Please read carefully before using our services",
+      "description": "The terms for using the PrimeDesk website and enquiring about our services.",
+      "updatedAt": "2026-12-04",
       "rows": [
         {
-          "heading": "Terms & Conditions",
+          "heading": "About these terms",
           "blocks": [
             {
-              "text": "Our terms and conditions are being finalized and will be published here. For questions in the meantime, please contact us."
+              "text": "These terms apply to the public website operated by PrimeDesk Business Solutions in Houston, Texas. The site describes our marketing, web, brand, and events services and gives you a way to contact us."
+            }
+          ]
+        },
+        {
+          "heading": "Using the website",
+          "blocks": [
+            {
+              "text": "Use this website lawfully and provide accurate information when you contact us. Only submit material you have permission to share. Do not use the form to send spam, distribute malicious code, impersonate someone else, or interfere with the site’s operation."
+            }
+          ]
+        },
+        {
+          "heading": "Enquiries and service agreements",
+          "blocks": [
+            {
+              "text": "Submitting an enquiry starts a conversation about your needs. A project begins once both parties agree to the work in writing. The written agreement will set out the scope, deliverables, fees, timing, and any terms for changes or cancellation."
+            },
+            {
+              "text": "If these website terms and a signed service agreement differ on a matter relating to your project, the signed agreement governs that project."
+            }
+          ]
+        },
+        {
+          "heading": "Client materials and accounts",
+          "blocks": [
+            {
+              "text": "If we work together, provide the materials, access, and approvals agreed for the project. Only share accounts, content, and data that you are authorized to provide. Your service agreement sets out how we handle access, deliverables, and handover."
+            }
+          ]
+        },
+        {
+          "heading": "Website content and ownership",
+          "blocks": [
+            {
+              "text": "Site text, graphics, branding, and other material may be protected by intellectual property rights held by PrimeDesk or the relevant rights holder. You may browse the site and share links to its pages. Get permission from the relevant rights holder before reproducing or using protected material commercially."
+            }
+          ]
+        },
+        {
+          "heading": "Third-party services and results",
+          "blocks": [
+            {
+              "text": "Projects may depend on services such as search engines, advertising platforms, social networks, or hosting providers. Their policies, pricing, and availability can change. Specific obligations for third-party costs and accounts are set out in your service agreement."
+            },
+            {
+              "text": "Marketing results vary with factors such as budget, market conditions, and platform changes. Website descriptions and examples are general information. Any commitments specific to your project belong in the written agreement."
+            }
+          ]
+        },
+        {
+          "heading": "Website availability and privacy",
+          "blocks": [
+            {
+              "text": "We may update the website and its content from time to time. Our Privacy Policy explains how we handle information from visits and enquiries."
+            }
+          ],
+          "links": [
+            {
+              "label": "Read our Privacy Policy",
+              "href": "/privacy-policy"
+            }
+          ]
+        },
+        {
+          "heading": "Changes and contact",
+          "blocks": [
+            {
+              "text": "We’ll post updates to these website terms here and update the date at the top. If you have questions about these terms or a proposed project, contact PrimeDesk Business Solutions."
+            }
+          ],
+          "links": [
+            {
+              "label": "Email PrimeDesk",
+              "href": "mailto:fareed.huda@primedeskgroup.com"
             }
           ],
           "cta": true
