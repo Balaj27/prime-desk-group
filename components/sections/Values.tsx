@@ -4,7 +4,7 @@ import type content from "@/data/landing-page.json";
 import styles from "./Values.module.css";
 
 type Props = {
-  content: typeof content.values & { image: { position?: string } };
+  content: Omit<typeof content.values, "description"> & { description?: string; image: { position?: string } };
   imageLeftOnDesktop?: boolean;
   /** Keeps the tablet layout up to 1440px instead of 1200px, as inner pages do. */
   tabletUntil1440?: boolean;
@@ -35,7 +35,7 @@ export default function Values({ content: values, imageLeftOnDesktop = false, ta
       <div className={styles.container}>
         <div className={styles.header}>
           <h2 className="h1">{values.heading}</h2>
-          <p className={`body18 ${styles.description}`}>{values.description}</p>
+          {values.description && <p className={`body18 ${styles.description}`}>{values.description}</p>}
         </div>
         <div className={styles.columns} style={{ "--value-count": cards.length } as CSSProperties}>
           <div className={styles.column}>

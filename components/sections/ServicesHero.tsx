@@ -15,7 +15,7 @@ function IconBadge({ src }: { src: string }) {
 }
 
 export default function ServicesHero({ content: hero }: Props) {
-  const { statCard, imageCard, tagCard } = hero;
+  const { statCard, imageCard, audienceCard } = hero;
   return (
     <section className={styles.section}>
       <div className={styles.container}>
@@ -61,16 +61,9 @@ export default function ServicesHero({ content: hero }: Props) {
             </article>
           </Appear>
 
-          <Appear delay={0.5} className={`${styles.cardSlot} ${styles.tagSlot}`}>
-            <article className={`${styles.card} ${styles.tagCard}`}>
-              <h3>{tagCard.title}</h3>
-              <div className={styles.tags}>
-                {tagCard.tags.map((tag) => (
-                  <span key={tag} className={styles.tag}>
-                    {tag}
-                  </span>
-                ))}
-              </div>
+          <Appear delay={0.5} className={`${styles.cardSlot} ${styles.audienceSlot}`}>
+            <article className={`${styles.card} ${styles.audienceCard}`}>
+              <h3>{audienceCard.title}</h3>
             </article>
           </Appear>
         </div>
