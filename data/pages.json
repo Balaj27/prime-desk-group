@@ -79,8 +79,9 @@
       "heading": "What makes us different",
       "description": "One team for marketing, web, brand, and events.",
       "image": {
-        "src": "/images/values-team.webp",
-        "alt": "The PrimeDesk team"
+        "src": "/images/about-team-collaboration.webp",
+        "alt": "The PrimeDesk team reviewing designs together in person and on a video call",
+        "position": "50% 25%"
       },
       "items": [
         {
