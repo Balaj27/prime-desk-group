@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import type content from "@/data/landing-page.json";
 import styles from "./Hero.module.css";
 
-const ROLE_INTERVAL_MS = 2600;
+const ROLE_INTERVAL_MS = 1300;
 
 type Props = { headline: typeof content.hero.headline; subhead: string };
 
