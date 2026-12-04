@@ -120,7 +120,8 @@
   overflow: hidden;
 }
 
-.image img {
+.image img,
+.compactImage img {
   object-fit: cover;
 }
 
@@ -223,6 +224,10 @@
   padding: 0 20px 40px;
 }
 
+.compactImage {
+  display: none;
+}
+
 .compactDetails .summary {
   gap: 16px;
 }
@@ -319,6 +324,19 @@
   .title {
     font-size: 28px;
     line-height: 33.6px;
+  }
+
+  .compactImage {
+    position: relative;
+    display: block;
+    aspect-ratio: 1;
+    margin-bottom: 20px;
+    overflow: hidden;
+    border-radius: 16px;
+  }
+
+  .row[id="digital-marketing"] .compactImage img {
+    object-position: center 10%;
   }
 }
 

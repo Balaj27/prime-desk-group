@@ -83,6 +83,9 @@ export default function Services({ content: services, staticUntil1440 = false }:
                 </div>
               </div>
               <div className={styles.compactDetails}>
+                <div className={styles.compactImage}>
+                  <Image src={item.image} alt="" fill sizes="(max-width: 809.98px) calc(100vw - 40px), 1px" quality={85} />
+                </div>
                 <ServiceDetails item={item} />
               </div>
             </article>
