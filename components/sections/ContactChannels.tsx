@@ -19,28 +19,39 @@ function breakAtSign(text: string) {
 }
 
 export default function ContactChannels({ content }: Props) {
+  const [location, ...channels] = content.items;
+
   return (
     <section className={styles.section}>
-      <div className={styles.container}>
-        <Reveal className={styles.heading}>
-          <h2 className="h1">{content.heading}</h2>
-        </Reveal>
-        <div className={styles.cards}>
-          {content.items.map((item, index) => (
-            <Reveal key={item.title} delay={0.1 + index * 0.1} className={styles.cardSlot}>
-              <article className={styles.card}>
-                <span className={styles.icon}>
-                  <Image src={item.icon} alt="" width={35} height={35} unoptimized />
-                </span>
-                <div className={styles.text}>
-                  <h3>{item.href ? <a href={item.href}>{breakAtSign(item.title)}</a> : item.title}</h3>
-                  <p>{item.description}</p>
-                </div>
-              </article>
-            </Reveal>
-          ))}
+      <Reveal className={styles.container}>
+        <div className={styles.postcard}>
+          <h2 className={styles.heading}>{content.heading}</h2>
+          <div className={styles.location}>
+            <span className={styles.stamp}>
+              <Image src={location.icon} alt="" width={25} height={25} unoptimized />
+            </span>
+            <div>
+              <p className={styles.label}>{location.description}</p>
+              <p className={styles.city}>{location.title}</p>
+            </div>
+          </div>
         </div>
-      </div>
+        <ul className={styles.channels}>
+          {channels.map((item) => (
+            <li key={item.title}>
+              <a className={styles.channel} href={item.href}>
+                <span className={styles.channelHeader}>
+                  <span className={styles.icon}>
+                    <Image src={item.icon} alt="" width={21} height={21} unoptimized />
+                  </span>
+                  <span className={styles.label}>{item.description}</span>
+                </span>
+                <span className={styles.value}>{breakAtSign(item.title)}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </Reveal>
     </section>
   );
 }
