@@ -44,8 +44,7 @@
   object-fit: cover;
 }
 
-/* Inner pages keep their tablet layout up to 1440px. */
-@media (max-width: 1439.98px) {
+@media (width < 1024px) {
   .grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
