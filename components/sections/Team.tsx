@@ -22,7 +22,7 @@ export default function Team({ content: team }: Props) {
                     src={member.image}
                     alt={`${member.name} at PrimeDesk`}
                     fill
-                    sizes="(width < 810px) calc(100vw - 40px), (width < 1024px) calc(50vw - 40px), (width < 1260px) calc(20vw - 28px), 224px"
+                    sizes="(width < 810px) calc(100vw - 40px), (width < 1024px) calc(50vw - 40px), (width < 1260px) calc(25vw - 30px), 285px"
                     quality={85}
                   />
                 </div>
