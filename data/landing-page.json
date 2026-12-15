@@ -20,7 +20,7 @@
       }
     ],
     "cta": {
-      "label": "Get in Touch",
+      "label": "Explore My Options",
       "href": "/contact"
     },
     "menuGroups": [
@@ -107,7 +107,7 @@
     },
     "subhead": "Marketing team for people who are good at something else.",
     "primaryCta": {
-      "label": "Get in Touch",
+      "label": "Explore My Options",
       "href": "/contact"
     },
     "secondaryCta": {
@@ -226,7 +226,7 @@
     "description": "One team for marketing, web, brand, and events.",
     "background": "/images/service-background.webp",
     "cta": {
-      "label": "Get in Touch",
+      "label": "Explore My Options",
       "href": "/contact"
     },
     "items": [
@@ -381,7 +381,7 @@
   "cta": {
     "description": "Tell us about your business. We'll tell you where we'd start.",
     "button": {
-      "label": "Get in Touch",
+      "label": "Explore My Options",
       "href": "/contact"
     }
   },

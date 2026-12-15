@@ -25,7 +25,7 @@
     "closing": {
       "description": "Book a call. We'll look at where you are and tell you where to start.",
       "button": {
-        "label": "Get in Touch",
+        "label": "Explore My Options",
         "href": "/contact"
       }
     }
@@ -106,7 +106,7 @@
     "cta": {
       "description": "",
       "button": {
-        "label": "Get in Touch",
+        "label": "Explore My Options",
         "href": "/contact"
       }
     }
