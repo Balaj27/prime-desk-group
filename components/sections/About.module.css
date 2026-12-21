@@ -1,6 +1,10 @@
 .section {
-  padding: 96px 30px 56px;
+  padding: clamp(32px, 5vw, 56px) 30px;
   overflow: clip;
+}
+
+.section + section {
+  padding-top: 0;
 }
 
 .container {
@@ -9,15 +13,14 @@
 }
 
 .statement {
-  width: 698px;
-  margin-left: auto;
+  text-align: center;
+  text-wrap: balance;
   font-size: 32px;
   line-height: 1.2;
 }
 
 @media (max-width: 1199.98px) {
   .statement {
-    width: 74%;
     font-size: 28px;
   }
 }
@@ -28,9 +31,7 @@
   }
 
   .statement {
-    width: 100%;
     max-width: 622px;
     margin-inline: auto;
-    text-align: center;
   }
 }

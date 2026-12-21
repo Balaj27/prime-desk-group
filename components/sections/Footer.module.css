@@ -77,7 +77,11 @@
 .contactItem {
   display: flex;
   gap: 10px;
-  height: 42.8px;
+  min-height: 42.8px;
+}
+
+.contactItem:has(a[href^="mailto:"]) {
+  align-items: center;
 }
 
 .contactItem a {

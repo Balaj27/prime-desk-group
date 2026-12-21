@@ -115,7 +115,7 @@
     "hero": {
       "heading": "Let's talk",
       "image": {
-        "src": "/images/contact-portrait.webp"
+        "src": "/images/contact-portrait-wide.webp"
       },
       "form": {
         "contactHeading": "Where can we contact you?",

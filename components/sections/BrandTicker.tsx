@@ -8,10 +8,7 @@ export default function BrandTicker({ items }: { items: string[] }) {
       <Ticker gap={35}>
         {items.map((item, index) => (
           <Fragment key={`${item}-${index}`}>
-            <div className={styles.item}>
-              <span className={styles.slash}>/</span>
-              <span>{item}</span>
-            </div>
+            <span className={styles.item}>{item}</span>
             <span className={styles.line} />
           </Fragment>
         ))}

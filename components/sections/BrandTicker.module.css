@@ -1,23 +1,17 @@
 .section {
   display: flex;
   align-items: center;
-  height: 113px;
+  height: 80px;
   border-bottom: 1px solid var(--gray-212);
   overflow: clip;
 }
 
 .item {
-  display: flex;
   flex: none;
-  gap: 8px;
   font-size: 18px;
   line-height: 25.2px;
   color: var(--gray-82);
   white-space: nowrap;
-}
-
-.slash {
-  color: var(--accent);
 }
 
 .line {
