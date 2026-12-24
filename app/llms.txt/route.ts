@@ -11,7 +11,7 @@ export function GET() {
 
 > ${site.description}
 
-${site.name} is a full-service marketing agency based in ${site.city}, Texas, founded in ${site.founded}. The team spans four countries and works as an embedded marketing department for small businesses in ${site.industries.join(", ").toLowerCase()}.
+${site.name} is a full-service marketing agency based in ${site.city}, Texas, founded in ${site.founded}. The team spans four countries and works as an embedded marketing department for owner-led businesses in ${site.industries.join(", ").toLowerCase()}.
 
 ## Pages
 

@@ -121,7 +121,7 @@
   .rail {
     display: flex;
     gap: 20px;
-    width: 1400px;
+    width: max-content;
     will-change: transform;
   }
 
@@ -129,8 +129,8 @@
     position: static;
     display: block;
     flex: none;
-    width: 335px;
-    height: 426px;
+    width: min(335px, 100vw - 40px);
+    min-height: 426px;
   }
 
   .slot {
@@ -138,7 +138,8 @@
   }
 
   .card {
-    padding: 48px 24px;
+    padding: 24px;
+    gap: 16px;
     border-radius: 0;
   }
 
@@ -151,8 +152,13 @@
   }
 
   .number {
-    font-size: 72px;
-    line-height: 86.4px;
+    font-size: 56px;
+    line-height: 1.2;
+  }
+
+  .text p {
+    font-size: 16px;
+    line-height: 1.4;
   }
 
   .scrollSpacer {

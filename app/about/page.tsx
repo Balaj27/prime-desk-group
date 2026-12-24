@@ -12,8 +12,8 @@ import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/site";
 
 const page = pages.about;
-const title = "About PrimeDesk | Houston Marketing Team for Small Businesses";
-const description = `${page.hero.lead} ${page.hero.overview}`;
+const title = "About PrimeDesk | Marketing Agency for Small Teams and Owner-Led Businesses";
+const description = "PrimeDesk is a team of marketers, designers and developers. Our services fit best for owner-led businesses and small teams that are busy serving their clients.";
 
 export const metadata = pageMetadata({
   title,

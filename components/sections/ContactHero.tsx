@@ -10,11 +10,11 @@ type Props = { content: typeof page.contact.hero };
 type Status = "idle" | "sending" | "sent" | "error";
 const steps = ["services", "goals", "contact"] as const;
 type Step = (typeof steps)[number];
-const stepLabels: Record<Step, string> = { services: "Services", goals: "Goals", contact: "Contact" };
+const stepLabels: Record<Step, string> = { services: "Services", goals: "What you need", contact: "Your details" };
 const serviceIcons: Record<string, string> = {
   "Digital marketing": "M3 10v4h4l10 4V6L7 10H3Zm4 4 2 6h3l-2-5m10-6 2-1m-2 4h2m-2 3 2 1",
   "Web and creative": "M3 5h18v14H3zM3 9h18m-12 3-2 2 2 2m6-4 2 2-2 2",
-  "Brand and documentation": "M6 3h8l4 4v14H6zM14 3v5h4m-9 4h6m-6 4h6",
+  "Brand and documents": "M6 3h8l4 4v14H6zM14 3v5h4m-9 4h6m-6 4h6",
   "Events and PR": "M3 6h18v15H3zM7 3v6m10-6v6M3 11h18m-13 5 2 2 4-4",
 };
 
@@ -127,7 +127,7 @@ export default function ContactHero({ content: hero }: Props) {
                     {form.needs.label}
                   </h2>
                   <fieldset className={styles.needs} aria-labelledby="contact-services" aria-describedby="contact-services-hint">
-                    <p id="contact-services-hint">Select all that apply.</p>
+                    <p id="contact-services-hint">Pick all that apply.</p>
                     <div className={styles.options} onChange={() => setNeedsError(false)}>
                       {form.needs.options.map((option) => (
                         <label key={option} className={styles.option}>
@@ -154,6 +154,7 @@ export default function ContactHero({ content: hero }: Props) {
                   <h2 id="contact-details" tabIndex={-1} aria-describedby="contact-step-count" data-active-heading={step === "contact" && !sent ? "" : undefined}>
                     {form.contactHeading}
                   </h2>
+                  <p>{form.replyTime}</p>
                   <fieldset className={styles.names} aria-labelledby="contact-details" disabled={step !== "contact"}>
                     <label className={styles.field}>
                       {form.name.label}

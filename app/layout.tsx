@@ -25,7 +25,7 @@ const display = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   applicationName: site.name,
-  title: { default: "PrimeDesk | Marketing Agency for Small Businesses", template: "%s | PrimeDesk" },
+  title: { default: "PrimeDesk | Marketing Agency for Small Teams and Owner-Led Companies", template: "%s | PrimeDesk" },
   description: site.description,
   authors: [{ name: site.legalName }],
   formatDetection: { telephone: false },

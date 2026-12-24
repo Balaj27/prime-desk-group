@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Appear from "@/components/ui/Appear";
 import type page from "@/data/pages.json";
 import styles from "./Impact.module.css";
@@ -12,9 +13,7 @@ export default function Impact({ content: impact }: Props) {
         <article className={styles.review}>
           <p className={styles.quote}>{review.quote}</p>
           <div className={styles.author}>
-            <span className={styles.initials} aria-hidden="true">
-              {review.initials}
-            </span>
+            <Image className={styles.portrait} src={review.image} alt="" width={58} height={58} />
             <div>
               <p className={styles.name}>{review.name}</p>
               <p className="body18">{review.role}</p>

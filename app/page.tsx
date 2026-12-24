@@ -14,7 +14,7 @@ import { faqSchema } from "@/lib/schema";
 import { pageMetadata, site } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "PrimeDesk | Marketing Agency for Small Businesses",
+  title: "PrimeDesk | Marketing Agency for Small Teams and Owner-Led Companies",
   description: site.description,
   path: "/",
   image: "/og/home.jpg",

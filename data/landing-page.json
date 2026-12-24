@@ -25,7 +25,7 @@
     },
     "menuGroups": [
       {
-        "title": "Main Pages",
+        "title": "Pages",
         "links": [
           {
             "label": "Home",
@@ -49,8 +49,8 @@
   },
   "hero": {
     "headline": {
-      "prefix": "You are",
-      "suffix": "we are marketers",
+      "prefix": "You're",
+      "suffix": "We're marketers",
       "roles": [
         { "label": "an attorney", "icon": "scales" },
         { "label": "a hotelier", "icon": "bed" },
@@ -111,7 +111,7 @@
       "href": "/contact"
     },
     "secondaryCta": {
-      "label": "See our services",
+      "label": "See what we do",
       "href": "/services"
     },
     "tags": [
@@ -124,7 +124,7 @@
         "href": "/services#web-creative"
       },
       {
-        "label": "Brand & Documentation",
+        "label": "Brand & Documents",
         "href": "/services#brand-documentation"
       },
       {
@@ -169,30 +169,30 @@
     ]
   },
   "process": {
-    "heading": "How we work",
+    "heading": "How it works",
     "steps": [
       {
         "number": "01",
         "title": "Discover",
-        "description": "We learn about your business. Your customers, competitors, vendors, workflows, markets, pricing, margins, team, goals, sales process.",
+        "description": "We learn about your business - who your customers are, who your competitors are, who your vendors are, what workflows you use, what markets you play in, what your pricing strategy is, what your margins look like, who is on your team, what your goals are, what your sales process is and much more.",
         "image": "/images/discover.png"
       },
       {
         "number": "02",
         "title": "Strategize",
-        "description": "We build a plan for your business. Your positioning, messaging, offers, channels, content, budget, calendar, priorities, targets.",
+        "description": "We build a plan that will suit your business. This will include your positioning, your messaging, what you offer, the channels you should focus on, the type of content we should use, the budget you will need, your marketing calendar, your priorities from a marketing perspective and your targets.",
         "image": "/images/strategize.png"
       },
       {
         "number": "03",
         "title": "Execute",
-        "description": "We do the work while you run the business. Content, creative, campaigns, emails, pages, posts, videos, graphics.",
+        "description": "This is why you hire us as your marketing team - you can continue to focus on operating the business while we handle the marketing. We will create the content, the creative, the campaigns, email marketing, manage your social media accounts, create video content, manage the branding and graphics.",
         "image": "/images/execute.png"
       },
       {
         "number": "04",
         "title": "Optimize",
-        "description": "We watch what's working and adjust. Your leads, traffic, engagement, opens, clicks, followers, reviews, conversions, spend, results.",
+        "description": "We closely monitor what’s working and what’s not working and share our findings with you on a weekly basis. We take your input and adjust what is not working - your leads, traffic, engagement, open rates, click rates, followers, reviews, conversions, spend and results.",
         "image": "/images/optimize.png"
       }
     ]
@@ -207,23 +207,23 @@
       {
         "icon": "/images/icon-collaboration.svg",
         "title": "Straight talk",
-        "description": "You receive clear answers and honest reporting. We tell you what is working and what is not. If something is not worth the investment, we will say so."
+        "description": "You receive clear answers and honest reporting. If something is not working we will be proactive in telling you about it. If we think that you should change direction or try something else we will come to you with clear reasoning. We will advise you what you should invest in and what might not be worth it for you."
       },
       {
         "icon": "/images/icon-innovation.svg",
-        "title": "Embedded",
-        "description": "We operate as an extension of your team. We join your calls, learn what matters to your business, and take responsibility for the work. When your priorities change, our plan changes with them."
+        "title": "Part of your team",
+        "description": "We operate as an extension of your team and request that you bring us along. We want to learn your business, learn what matters and apply marketing strategies where gaps exist. We change priorities when your plans change - just like your in-house marketing team would."
       },
       {
         "icon": "/images/icon-integrity.svg",
-        "title": "Built for small teams",
-        "description": "We understand that your time and budget are limited, and we plan accordingly. We keep the scope focused so your budget goes where it counts. If something is not paying off, we will recommend cutting it."
+        "title": "Built around your budget",
+        "description": "We understand that your time and budget are limited, and we plan accordingly. We keep the scope focused so your budget goes where it counts. This is why we recommend smaller experiments to test new ideas and initiatives before asking you to increase spend."
       }
     ]
   },
   "services": {
     "heading": "Services",
-    "description": "One team for marketing, web, brand, and events.",
+    "description": "One team for your marketing, website, brand, events and PR.",
     "background": "/images/service-background.webp",
     "cta": {
       "label": "Explore My Options",
@@ -233,7 +233,7 @@
       {
         "number": "01",
         "title": "Digital Marketing",
-        "summary": "The engine. We plan it, run it, and report on it every month.",
+        "summary": "The engine. We plan it, run it and show you the numbers every month.",
         "image": "/images/service-digital-marketing-photo.webp",
         "offerings": [
           "Digital strategy",
@@ -251,7 +251,7 @@
       {
         "number": "02",
         "title": "Web & Creative",
-        "summary": "Your website and everything built around it. We design it, write it, and keep it current.",
+        "summary": "Your website and everything around it. We design it and keep it current.",
         "image": "/images/service-web-creative-photo.webp",
         "offerings": [
           "Website design",
@@ -264,23 +264,23 @@
       },
       {
         "number": "03",
-        "title": "Brand & Documentation",
-        "summary": "The look behind your business. Everything your customers see stays consistent.",
+        "title": "Brand & Documents",
+        "summary": "So you look like the same company everywhere your customers see you.",
         "image": "/images/service-brand-documentation-photo.webp",
         "offerings": [
           "Brand identity",
           "Brand guidelines",
           "Brochures and decks",
-          "Service documentation"
+          "Service sheets and documents"
         ],
         "category": "Service",
-        "contactOption": "Brand and documentation",
+        "contactOption": "Brand and documents",
         "id": "brand-documentation"
       },
       {
         "number": "04",
         "title": "Events & PR",
-        "summary": "Offered case by case, in person where geography allows.",
+        "summary": "We support increased presence in events and create opportunities to build your social credibility.",
         "image": "/images/service-events-pr-photo.webp",
         "offerings": [
           "Press releases",
@@ -297,7 +297,7 @@
   },
   "faq": {
     "heading": "Frequently asked questions",
-    "description": "Answers about working with PrimeDesk.",
+    "description": "Answers about working with us.",
     "tabs": [
       {
         "label": "General",
@@ -334,47 +334,47 @@
     "items": [
       {
         "question": "Who is PrimeDesk for?",
-        "answer": "Small teams and owner-led businesses that are great at what they do and too busy to market it. You do not have a marketing team in-house, and you want one."
+        "answer": "PrimeDesk is best suited for small teams and owner-led businesses that are great at what they do and too busy to market it. We intentionally take this positioning because we can make a lot happen with limited resources in these types of businesses and teams."
       },
       {
         "question": "Where are you based?",
-        "answer": "We are based in the United States. We work with clients remotely and meet in person where it makes sense."
+        "answer": "PrimeDesk is a US-based company with remote team members."
       },
       {
         "question": "Can I hire you for one service?",
-        "answer": "Yes. Choose the services you need. Many clients start with one and add more as the results come in."
+        "answer": "Yes, you can. We start with a discussion and recommend what services you should take from us. We generally don’t recommend any client to take all of our services. Most clients start with basics like website and social media and then stack on other services such as email marketing, public relations, events, branding and more."
       },
       {
         "question": "How much does it cost?",
-        "answer": "It depends on the services you choose. Most clients select a bundle of services and pay one flat monthly fee. We start with a free strategy session, and then we send a clear proposal with no surprises."
+        "answer": "Your cost depends on the services you take from us. We work on a retainer model so it generally comes to a monthly fee based on the services you pick. We start with a strategy session based on which we create a proposal."
       },
       {
         "question": "Do you charge for advice and quick questions?",
-        "answer": "No. If you have a question about your marketing or a decision you are weighing, ask us. We do not bill for one-off advice or quick questions, and we do not count minutes. We want you to feel comfortable reaching out."
+        "answer": "No, we don’t. In fact, we encourage this. We request that you come to us with all your marketing, branding, website, social media, creative, content, PR and other questions. We want to help you grow and often support clients with starter services for new initiatives without any additional fees."
       },
       {
         "question": "Can I change my services later?",
-        "answer": "Yes. Your needs will change as your business grows, and your services can change with them. Tell us what you want to add or drop, and we will adjust the plan. We confirm any change to your scope with you before it takes effect."
+        "answer": "Yes, and this is very common. You start with a set of services but will quickly realize that you need more from us than you originally anticipated. So we remain flexible with you - just like your own in-house marketing company would."
       },
       {
         "question": "How much of my time do you need?",
-        "answer": "The first few weeks need the most from you. We learn your business, your customers, and your goals. After that, you join a regular check-in call and give feedback on our ideas and creative. We handle the thinking and the heavy lifting."
+        "answer": "The first few weeks will seem most heavy as we need to learn from you how you work, operate, manage, talk to clients and more. Once we have a good understanding of your business, the load on you is minimal - generally one weekly meeting and the time it takes you to give us approvals and feedback. All the other heavy-lifting is on us."
       },
       {
         "question": "Who does the work?",
-        "answer": "Our team does. We handle strategy, content, design, websites, and ads, and we assign you a point of contact."
+        "answer": "Our team. We only rely on you or your team to move things forward, get approvals, updates and feedback."
       },
       {
         "question": "Do you shoot photo or video on site?",
-        "answer": "Yes. We work with trusted local photographers and videographers who shoot at your location and bill you directly. We plan the shoot with them and put the content to work in your marketing."
+        "answer": "Yes, we do. We bring in local photographers or videographers who shoot at your location and bill you for these services. Depending on our service agreement sometimes we build this into our monthly retainer."
       },
       {
         "question": "What do you report on?",
-        "answer": "The results that matter to your business: leads, website traffic, social engagement, email opens and clicks, followers, and reviews. Every month, we explain what the numbers mean and what we recommend next."
+        "answer": "We report on various things relevant to your business: website traffic, social media engagement, email open and click rates, reviews, leads etc. If you want deeper reporting with richer data, we help recommend tools that you have to invest in."
       },
       {
-        "question": "Who owns my accounts, site, and content?",
-        "answer": "You do. Your accounts, website, and content belong to you. We work inside them with your permission, and you keep full access at all times. If we ever part ways, everything stays with you."
+        "question": "Who owns my accounts, site and content?",
+        "answer": "You do - always. We request access but encourage you to create them initially. If you prefer not to create them and manage credentials, we can do this for you as well. We will share records with you so you still have full access whenever you desire it."
       }
     ]
   },
@@ -387,10 +387,10 @@
   },
   "footer": {
     "name": "PrimeDesk",
-    "description": "PrimeDesk is a Houston based marketing agency for small team and owner-led businesses. Marketing, web, brand, and events from one embedded team.",
+    "description": "PrimeDesk is a Houston marketing team for small teams and owner-led companies. We handle your marketing, website and brand, so you can run the business.",
     "columns": [
       {
-        "title": "Main Pages",
+        "title": "Pages",
         "links": [
           {
             "label": "About",
@@ -421,13 +421,13 @@
       }
     ],
     "contact": {
-      "title": "Have a question?",
+      "title": "Got a question?",
       "items": [
         {
           "icon": "/images/icon-phone.svg",
           "label": "+1 (832) 819-8366",
           "href": "tel:+18328198366",
-          "note": "Monday to Friday, 9am to 5pm"
+          "note": "Monday to Friday, 9am to 5pm CST"
         },
         {
           "icon": "/images/icon-email.svg",

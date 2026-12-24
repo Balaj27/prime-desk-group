@@ -42,8 +42,8 @@ export default function HeroRole({ headline, subhead }: Props) {
         <use href={`/images/hero-icons.svg#${role.icon}`} />
       </svg>
       <div className={styles.intro}>
-        <h1 className={styles.headline} aria-label={`${prefix} ${roles[0].label}, ${suffix}.`} data-wide-role={role.label.length >= 28}>
-          {prefix} <span key={role.label} className={styles.role}>{role.label}</span>, <span className={styles.suffix}>{suffix}.</span>
+        <h1 className={styles.headline} aria-label={`${prefix} ${roles[0].label}. ${suffix}.`} data-wide-role={role.label.length >= 28}>
+          {prefix} <span key={role.label} className={styles.role}>{role.label}</span>. <span className={styles.suffix}>{suffix}.</span>
         </h1>
         <p className={styles.subhead}>{subhead}</p>
       </div>

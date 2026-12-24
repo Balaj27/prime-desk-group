@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/site";
 
 const page = pages.contact;
 const title = "Contact PrimeDesk | Book a Call";
-const description = "Contact PrimeDesk about marketing, web, brand, and events for your business.";
+const description = "Contact PrimeDesk about marketing, social, web, brand, events and PR for your business.";
 
 export const metadata = pageMetadata({
   title,

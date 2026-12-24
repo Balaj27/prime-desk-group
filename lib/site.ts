@@ -13,7 +13,7 @@ export const site = {
   country: "US",
   founded: "2025",
   description:
-    "PrimeDesk is a Houston marketing team for small businesses. Social, ads, SEO, web, and brand work from one embedded partner.",
+    "No marketing team in-house? PrimeDesk runs your social, ads, SEO, website and brand from Houston.",
   industries: ["Real estate", "Construction", "Legal", "Healthcare", "Financial services"],
 };
 

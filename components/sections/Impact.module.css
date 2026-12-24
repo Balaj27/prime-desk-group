@@ -47,16 +47,10 @@
   }
 }
 
-.initials {
-  display: flex;
+.portrait {
   flex: none;
-  align-items: center;
-  justify-content: center;
-  width: 58px;
-  height: 58px;
-  border-radius: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
   background: var(--white);
-  color: var(--accent);
-  font-size: 20px;
-  font-weight: 700;
 }

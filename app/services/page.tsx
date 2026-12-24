@@ -11,8 +11,8 @@ import { pageMetadata } from "@/lib/site";
 const page = pages.services;
 
 export const metadata = pageMetadata({
-  title: "Marketing, Web, Brand, Events & PR | PrimeDesk",
-  description: page.hero.description,
+  title: "Marketing, Social, Web, Brand, Events & PR | PrimeDesk",
+  description: "Marketing, Social, Web, Brand, Events & PR. Full service marketing for small teams and owner-led businesses.",
   path: "/services",
   image: "/og/services.jpg",
 });

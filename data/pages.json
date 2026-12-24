@@ -1,7 +1,7 @@
 {
   "services": {
     "hero": {
-      "heading": "One team for marketing, web, brand, and events",
+      "heading": "One team for Marketing, Social, Web, Brand, Events & PR",
       "description": "Work with us to define the services your business needs.",
       "eyebrow": "Our services",
       "statCard": {
@@ -16,14 +16,14 @@
         "title": "One partner",
         "image": "/images/You-run-the-business.-We-run-the-marketing.2.png",
         "icon": "/images/icon-brand-growth.svg",
-        "description": "Many different marketing solutions."
+        "description": "Everything your marketing needs, in one place."
       },
       "audienceCard": {
         "title": "Small teams and owner-led businesses that are great at what they do and too busy to market it."
       }
     },
     "closing": {
-      "description": "Book a call. We'll look at where you are and tell you where to start.",
+      "description": "Book a call. We'll look at where you are and tell you where we'd start.",
       "button": {
         "label": "Explore My Options",
         "href": "/contact"
@@ -34,22 +34,21 @@
     "hero": {
       "heading": "About",
       "lead": "PrimeDesk started in Houston.",
-      "overview": "We are a team of marketers, designers and developers. Our services fit best for owner-led businesses and small teams that are busy serving their clients.",
+      "overview": "We are a team of marketers, designers and developers. Our services fit best for small teams and owner-led businesses.",
       "paragraphs": [
-        "Marketing is usually an afterthought for these teams, and it is hard to find the time for it. We fill that gap. We join your team and act as your marketing department.",
-        "We come to you with ideas and ask for your input on strategy and execution, so you never have to set the direction yourself. Over time, we learn your business well enough to act as an extension of your team and handle your marketing needs."
+        "Marketing is an afterthought for these teams that are busy serving their clients. We fill that gap as their marketing team."
       ]
     },
     "impact": {
       "review": {
-        "quote": "Fareed led large accounts and projects in digital agencies before starting PrimeDesk. Today he works with small teams and owner-led businesses to give them the marketing edge that they never had before.",
+        "quote": "I led global clients and accounts at digital agencies before starting PrimeDesk. Now I bring that to owner-led companies that never had it.",
         "name": "Fareed Huda",
         "role": "CEO",
-        "initials": "FH"
+        "image": "/images/team-fareed-profile.webp"
       }
     },
     "different": {
-      "heading": "What makes us different",
+      "heading": "Why PrimeDesk",
       "image": {
         "src": "/images/about-team-collaboration.webp",
         "alt": "The PrimeDesk team reviewing designs together in person and on a video call",
@@ -58,28 +57,28 @@
       "items": [
         {
           "icon": "/images/icon-innovation.svg",
-          "title": "Embedded, not outsourced.",
-          "description": "We work as part of your team."
+          "title": "Your team, not a vendor.",
+          "description": "We work inside your business, not from the outside."
         },
         {
           "icon": "/images/icon-integrity.svg",
           "title": "Built for small teams",
-          "description": "Our process and pricing fit small teams."
+          "description": "Our process and pricing fit companies without a marketing department."
         },
         {
           "icon": "/images/icon-collaboration.svg",
-          "title": "Nimble.",
-          "description": "When your priorities change, we adjust without rebuilding the scope."
+          "title": "Quick to adjust.",
+          "description": "Priorities change. We shift without rebuilding the scope."
         },
         {
           "icon": "/images/icon-collaboration.svg",
           "title": "One partner.",
-          "description": "Take the full program or just one service."
+          "description": "For all the various marketing needs."
         }
       ]
     },
     "team": {
-      "heading": "Our Team",
+      "heading": "Who you'll work with",
       "members": [
         {
           "name": "Fareed",
@@ -118,7 +117,8 @@
         "src": "/images/contact-portrait-wide.webp"
       },
       "form": {
-        "contactHeading": "Where can we contact you?",
+        "contactHeading": "How do we reach you?",
+        "replyTime": "We reply within two business days.",
         "name": {
           "label": "Name",
           "placeholder": "Your name"
@@ -136,17 +136,17 @@
           "placeholder": "Your company"
         },
         "needs": {
-          "label": "Get in touch",
+          "label": "What you need",
           "options": [
             "Digital marketing",
             "Web and creative",
-            "Brand and documentation",
+            "Brand and documents",
             "Events and PR"
           ]
         },
         "message": {
           "label": "Tell us about your goals",
-          "placeholder": "What are you hoping to achieve?"
+          "placeholder": "Tell us in a few bullets or lines."
         },
         "submitLabel": "Send message",
         "sendingLabel": "Sending...",
