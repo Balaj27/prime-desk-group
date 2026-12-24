@@ -340,45 +340,6 @@
   }
 }
 
-@media (min-width: 1200px) and (max-width: 1439.98px) {
-  .section[data-static-until-1440="true"] {
-    padding-bottom: 0;
-  }
-
-  [data-static-until-1440="true"] .line[data-hidden="true"] {
-    display: block;
-  }
-
-  [data-static-until-1440="true"] .expanded {
-    display: none;
-  }
-
-  [data-static-until-1440="true"] .row,
-  [data-static-until-1440="true"] .row[data-active="true"] {
-    transition: none;
-    min-height: 0;
-  }
-
-  [data-static-until-1440="true"] .compactDetails {
-    display: block;
-    width: min(1240px, 100%);
-    margin: 0 auto;
-  }
-
-  [data-static-until-1440="true"] .collapsed,
-  [data-static-until-1440="true"] .row[data-active="true"] .collapsed {
-    width: min(1200px, 100% - 40px);
-    padding: 32px 0 20px;
-    opacity: 1;
-    pointer-events: auto;
-  }
-
-  [data-static-until-1440="true"] .collapsed .titleRow {
-    flex: 0 0 85%;
-    width: auto;
-  }
-}
-
 @media (max-width: 599.98px) {
   .offerings {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -398,12 +359,6 @@
 
   .row[data-active="true"] .collapsed {
     visibility: hidden;
-  }
-}
-
-@media (min-width: 1200px) and (max-width: 1439.98px) {
-  [data-static-until-1440="true"] .row[data-active="true"] .collapsed {
-    visibility: visible;
   }
 }
 

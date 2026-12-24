@@ -25,7 +25,7 @@ export default function ServicesPage() {
         <JsonLd key={schema.name} data={schema} />
       ))}
       <ServicesHero content={page.hero} />
-      <Services content={landing.services} staticUntil1440 />
+      <Services content={landing.services} />
       <Cta content={page.closing} />
     </PageShell>
   );

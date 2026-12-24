@@ -41,7 +41,8 @@
   flex-direction: column;
   justify-content: space-between;
   gap: 40px;
-  height: 485.6px;
+  min-height: 485.6px;
+  height: 100%;
   padding: 32px;
   border-radius: 24px;
   overflow: hidden;
@@ -128,10 +129,9 @@
   text-wrap: balance;
 }
 
-/* This hero switches to its two-column layout at 1440px, earlier than the shared 1200px nav breakpoint. */
-@media (max-width: 1439.98px) {
+@media (max-width: 1199.98px) {
   .section {
-    padding: 22px 30px 0;
+    padding: 38px 30px 0;
   }
 
   .intro {
@@ -148,7 +148,7 @@
   }
 
   .card {
-    height: 100%;
+    min-height: 0;
   }
 
   .audienceCard h3 {
@@ -157,12 +157,6 @@
 
   .brandImage {
     object-position: 50% 0%;
-  }
-}
-
-@media (max-width: 1199.98px) {
-  .section {
-    padding-top: 38px;
   }
 }
 

@@ -9,8 +9,6 @@ import styles from "./Services.module.css";
 
 type Props = {
   content: typeof content.services;
-  /** Keeps rows static, with no hover expansion, up to 1440px instead of 1200px. */
-  staticUntil1440?: boolean;
 };
 
 function ServiceDetails({ item }: { item: Props["content"]["items"][number] }) {
@@ -26,11 +24,11 @@ function ServiceDetails({ item }: { item: Props["content"]["items"][number] }) {
   );
 }
 
-export default function Services({ content: services, staticUntil1440 = false }: Props) {
+export default function Services({ content: services }: Props) {
   const [active, setActive] = useState(0);
 
   return (
-    <section className={styles.section} data-static-until-1440={staticUntil1440}>
+    <section className={styles.section}>
       <div className={styles.header}>
         <Reveal>
           <h2 className="h1">{services.heading}</h2>
